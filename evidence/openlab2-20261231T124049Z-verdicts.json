@@ -1,0 +1,433 @@
+{
+ "run": "openlab2-20261231T124049Z",
+ "test_only": false,
+ "approved_analysis": true,
+ "passes": {
+  "1": {
+   "1": {
+    "attempt": 1,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 1283,
+    "pieces": 2,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "2": {
+    "attempt": 2,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 9201,
+    "pieces": 8,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "3": {
+    "attempt": 3,
+    "verdict": "Failed on size",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": "no reason",
+    "to_read": []
+   },
+   "4": {
+    "attempt": 4,
+    "verdict": "Failed on size",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": "no reason",
+    "to_read": []
+   },
+   "5": {
+    "attempt": 5,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 1285,
+    "pieces": 2,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "6": {
+    "attempt": 6,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": null,
+    "to_read": []
+   }
+  },
+  "2": {
+   "1": {
+    "attempt": 1,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 1285,
+    "pieces": 2,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "2": {
+    "attempt": 2,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 9201,
+    "pieces": 8,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "3": {
+    "attempt": 3,
+    "verdict": "Failed on size",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": "no reason",
+    "to_read": []
+   },
+   "4": {
+    "attempt": 4,
+    "verdict": "Failed on size",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": "no reason",
+    "to_read": []
+   },
+   "5": {
+    "attempt": 5,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 1283,
+    "pieces": 2,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "6": {
+    "attempt": 6,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": null,
+    "to_read": []
+   }
+  },
+  "3": {
+   "1": {
+    "attempt": 1,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 1285,
+    "pieces": 2,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "2": {
+    "attempt": 2,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 9201,
+    "pieces": 8,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "3": {
+    "attempt": 3,
+    "verdict": "Failed on size",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": "no reason",
+    "to_read": []
+   },
+   "4": {
+    "attempt": 4,
+    "verdict": "Failed on size",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": "no reason",
+    "to_read": []
+   },
+   "5": {
+    "attempt": 5,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 1285,
+    "pieces": 2,
+    "peer_reason": null,
+    "to_read": []
+   },
+   "6": {
+    "attempt": 6,
+    "verdict": "Connected",
+    "reason": "",
+    "size": 14773,
+    "pieces": 13,
+    "peer_reason": null,
+    "to_read": []
+   }
+  }
+ },
+ "comparison": {
+  "1": "",
+  "2": "",
+  "3": ""
+ },
+ "per_pass": {
+  "1": {
+   "1": "Yes",
+   "2": "Yes",
+   "3": "Yes"
+  },
+  "2": {
+   "1": "Yes",
+   "2": "Yes",
+   "3": "Yes"
+  },
+  "3": {
+   "1": "Yes",
+   "2": "Yes",
+   "3": "Yes"
+  }
+ },
+ "answers": {
+  "1": "Yes",
+  "2": "Yes",
+  "3": "Yes"
+ },
+ "observations": {
+  "p1a1": {
+   "gateway_log_names_the_peer": true
+  },
+  "p1a2": {
+   "gateway_log_names_the_peer": true
+  },
+  "p1a3": {
+   "gateway_log_names_the_peer": false,
+   "peer_kept_trying_seconds": 165,
+   "gateway_dropped_session_after_seconds": [
+    30
+   ],
+   "size_lines_at_the_gateway": 5,
+   "later_copies_of_each_piece": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "peer_log_after_the_split": [
+    "retransmit 1 of request with message ID 1",
+    "retransmit 2 of request with message ID 1",
+    "retransmit 3 of request with message ID 1",
+    "retransmit 4 of request with message ID 1",
+    "retransmit 5 of request with message ID 1",
+    "giving up after 5 retransmits",
+    "establishing IKE_SA failed, peer not responding"
+   ]
+  },
+  "p1a4": {
+   "gateway_log_names_the_peer": false,
+   "peer_kept_trying_seconds": 165,
+   "gateway_dropped_session_after_seconds": [
+    30
+   ],
+   "size_lines_at_the_gateway": 5,
+   "later_copies_of_each_piece": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "peer_log_after_the_split": [
+    "retransmit 1 of request with message ID 1",
+    "retransmit 2 of request with message ID 1",
+    "retransmit 3 of request with message ID 1",
+    "retransmit 4 of request with message ID 1",
+    "retransmit 5 of request with message ID 1",
+    "giving up after 5 retransmits",
+    "establishing IKE_SA failed, peer not responding"
+   ]
+  },
+  "p1a5": {
+   "gateway_log_names_the_peer": true
+  },
+  "p1a6": {
+   "gateway_log_names_the_peer": true
+  },
+  "p2a1": {
+   "gateway_log_names_the_peer": true
+  },
+  "p2a2": {
+   "gateway_log_names_the_peer": true
+  },
+  "p2a3": {
+   "gateway_log_names_the_peer": false,
+   "peer_kept_trying_seconds": 165,
+   "gateway_dropped_session_after_seconds": [
+    30
+   ],
+   "size_lines_at_the_gateway": 5,
+   "later_copies_of_each_piece": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "peer_log_after_the_split": [
+    "retransmit 1 of request with message ID 1",
+    "retransmit 2 of request with message ID 1",
+    "retransmit 3 of request with message ID 1",
+    "retransmit 4 of request with message ID 1",
+    "retransmit 5 of request with message ID 1",
+    "giving up after 5 retransmits",
+    "establishing IKE_SA failed, peer not responding"
+   ]
+  },
+  "p2a4": {
+   "gateway_log_names_the_peer": false,
+   "peer_kept_trying_seconds": 165,
+   "gateway_dropped_session_after_seconds": [
+    30
+   ],
+   "size_lines_at_the_gateway": 4,
+   "later_copies_of_each_piece": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "peer_log_after_the_split": [
+    "retransmit 1 of request with message ID 1",
+    "retransmit 2 of request with message ID 1",
+    "retransmit 3 of request with message ID 1",
+    "retransmit 4 of request with message ID 1",
+    "retransmit 5 of request with message ID 1",
+    "giving up after 5 retransmits",
+    "establishing IKE_SA failed, peer not responding"
+   ]
+  },
+  "p2a5": {
+   "gateway_log_names_the_peer": true
+  },
+  "p2a6": {
+   "gateway_log_names_the_peer": true
+  },
+  "p3a1": {
+   "gateway_log_names_the_peer": true
+  },
+  "p3a2": {
+   "gateway_log_names_the_peer": true
+  },
+  "p3a3": {
+   "gateway_log_names_the_peer": false,
+   "peer_kept_trying_seconds": 165,
+   "gateway_dropped_session_after_seconds": [
+    30
+   ],
+   "size_lines_at_the_gateway": 4,
+   "later_copies_of_each_piece": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "peer_log_after_the_split": [
+    "retransmit 1 of request with message ID 1",
+    "retransmit 2 of request with message ID 1",
+    "retransmit 3 of request with message ID 1",
+    "retransmit 4 of request with message ID 1",
+    "retransmit 5 of request with message ID 1",
+    "giving up after 5 retransmits",
+    "establishing IKE_SA failed, peer not responding"
+   ]
+  },
+  "p3a4": {
+   "gateway_log_names_the_peer": false,
+   "peer_kept_trying_seconds": 165,
+   "gateway_dropped_session_after_seconds": [
+    30
+   ],
+   "size_lines_at_the_gateway": 4,
+   "later_copies_of_each_piece": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "peer_log_after_the_split": [
+    "retransmit 1 of request with message ID 1",
+    "retransmit 2 of request with message ID 1",
+    "retransmit 3 of request with message ID 1",
+    "retransmit 4 of request with message ID 1",
+    "retransmit 5 of request with message ID 1",
+    "giving up after 5 retransmits",
+    "establishing IKE_SA failed, peer not responding"
+   ]
+  },
+  "p3a5": {
+   "gateway_log_names_the_peer": true
+  },
+  "p3a6": {
+   "gateway_log_names_the_peer": true
+  }
+ },
+ "to_review": []
+}

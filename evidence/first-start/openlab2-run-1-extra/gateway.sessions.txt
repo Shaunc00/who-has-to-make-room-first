@@ -1,0 +1,2 @@
+timeout: failed to run command 'swanctl': No such file or directory
+list-sas ended with 127

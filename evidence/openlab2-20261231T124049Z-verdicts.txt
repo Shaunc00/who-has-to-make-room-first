@@ -1,0 +1,38 @@
+Run openlab2-20261231T124049Z
+
+Pass 1
+  Attempt 1: Connected, 1283 bytes in 2 pieces
+  Attempt 2: Connected, 9201 bytes in 8 pieces
+  Attempt 3: Failed on size, 14773 bytes in 13 pieces. The peer log gives: no reason
+  Attempt 4: Failed on size, 14773 bytes in 13 pieces. The peer log gives: no reason
+  Attempt 5: Connected, 1285 bytes in 2 pieces
+  Attempt 6: Connected, 14773 bytes in 13 pieces
+  Comparison: fair
+  Questions: 1 Yes, 2 Yes, 3 Yes
+
+Pass 2
+  Attempt 1: Connected, 1285 bytes in 2 pieces
+  Attempt 2: Connected, 9201 bytes in 8 pieces
+  Attempt 3: Failed on size, 14773 bytes in 13 pieces. The peer log gives: no reason
+  Attempt 4: Failed on size, 14773 bytes in 13 pieces. The peer log gives: no reason
+  Attempt 5: Connected, 1283 bytes in 2 pieces
+  Attempt 6: Connected, 14773 bytes in 13 pieces
+  Comparison: fair
+  Questions: 1 Yes, 2 Yes, 3 Yes
+
+Pass 3
+  Attempt 1: Connected, 1285 bytes in 2 pieces
+  Attempt 2: Connected, 9201 bytes in 8 pieces
+  Attempt 3: Failed on size, 14773 bytes in 13 pieces. The peer log gives: no reason
+  Attempt 4: Failed on size, 14773 bytes in 13 pieces. The peer log gives: no reason
+  Attempt 5: Connected, 1285 bytes in 2 pieces
+  Attempt 6: Connected, 14773 bytes in 13 pieces
+  Comparison: fair
+  Questions: 1 Yes, 2 Yes, 3 Yes
+
+All three passes together
+  1. Does size stop the sign-in? Yes
+  2. Does the gateway have to act first, and can it do so early? Yes
+  3. Is the reason only in the gateway's log? Yes
+
+This is the automatic result. The reviewer judges the raw records against the same rules.

@@ -1,0 +1,326 @@
+2026-12-31T12:57:19 00[DMN] Starting IKE charon daemon (strongSwan 6.2.0, Linux 6.12.69-linuxkit, aarch64)
+2026-12-31T12:57:19 00[LIB] providers loaded by OpenSSL: legacy default
+2026-12-31T12:57:19 00[KNL] received netlink error: Unknown device type (95)
+2026-12-31T12:57:19 00[KNL] failed to create XFRM interface 'xfrmi-test-8928'
+2026-12-31T12:57:19 00[LIB] loaded plugins: charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+2026-12-31T12:57:19 00[JOB] spawning 16 worker threads
+2026-12-31T12:57:19 05[CFG] vici client 1 connected
+2026-12-31T12:57:19 08[CFG] vici client 1 requests: stats
+2026-12-31T12:57:19 10[CFG] vici client 1 disconnected
+2026-12-31T12:57:19 13[CFG] vici client 2 connected
+2026-12-31T12:57:19 15[CFG] vici client 2 requests: clear-creds
+2026-12-31T12:57:19 05[CFG] vici client 2 requests: get-keys
+2026-12-31T12:57:19 12[CFG] vici client 2 requests: get-shared
+2026-12-31T12:57:19 13[CFG] vici client 2 requests: load-cert
+2026-12-31T12:57:19 13[CFG] loaded certificate 'O=open-lab, CN=gateway.lab.invalid'
+2026-12-31T12:57:19 08[CFG] vici client 2 requests: load-cert
+2026-12-31T12:57:19 08[CFG] loaded certificate 'O=open-lab, CN=old-root'
+2026-12-31T12:57:19 10[CFG] vici client 2 requests: load-cert
+2026-12-31T12:57:19 10[LIB] unsupported public key algorithm
+2026-12-31T12:57:19 10[LIB] OpenSSL X.509 parsing failed
+2026-12-31T12:57:19 10[CFG] loaded certificate 'O=open-lab, CN=new-root'
+2026-12-31T12:57:19 15[CFG] vici client 2 requests: load-key
+2026-12-31T12:57:19 15[CFG] loaded ECDSA private key
+2026-12-31T12:57:19 05[CFG] vici client 2 requests: get-authorities
+2026-12-31T12:57:19 12[CFG] vici client 2 requests: get-pools
+2026-12-31T12:57:19 13[CFG] vici client 2 requests: get-conns
+2026-12-31T12:57:19 05[CFG] vici client 2 requests: load-conn
+2026-12-31T12:57:19 05[CFG]  conn p3a4-6aa0892f:
+2026-12-31T12:57:19 05[CFG]   child p3a4-6aa0892f:
+2026-12-31T12:57:19 05[CFG]    rekey_time = 3600
+2026-12-31T12:57:19 05[CFG]    life_time = 3960
+2026-12-31T12:57:19 05[CFG]    rand_time = 360
+2026-12-31T12:57:19 05[CFG]    rekey_bytes = 0
+2026-12-31T12:57:19 05[CFG]    life_bytes = 0
+2026-12-31T12:57:19 05[CFG]    rand_bytes = 0
+2026-12-31T12:57:19 05[CFG]    rekey_packets = 0
+2026-12-31T12:57:19 05[CFG]    life_packets = 0
+2026-12-31T12:57:19 05[CFG]    rand_packets = 0
+2026-12-31T12:57:19 05[CFG]    updown = (null)
+2026-12-31T12:57:19 05[CFG]    hostaccess = 0
+2026-12-31T12:57:19 05[CFG]    ipcomp = 0
+2026-12-31T12:57:19 05[CFG]    mode = TUNNEL
+2026-12-31T12:57:19 05[CFG]    policies = 1
+2026-12-31T12:57:19 05[CFG]    policies_fwd_out = 0
+2026-12-31T12:57:19 05[CFG]    dpd_action = none
+2026-12-31T12:57:19 05[CFG]    start_action = none
+2026-12-31T12:57:19 05[CFG]    close_action = none
+2026-12-31T12:57:19 05[CFG]    reqid = 0
+2026-12-31T12:57:19 05[CFG]    tfc = 0
+2026-12-31T12:57:19 05[CFG]    priority = 0
+2026-12-31T12:57:19 05[CFG]    interface = (null)
+2026-12-31T12:57:19 05[CFG]    if_id_in = 0
+2026-12-31T12:57:19 05[CFG]    if_id_out = 0
+2026-12-31T12:57:19 05[CFG]    mark_in = 0/0
+2026-12-31T12:57:19 05[CFG]    mark_in_sa = 0
+2026-12-31T12:57:19 05[CFG]    mark_out = 0/0
+2026-12-31T12:57:19 05[CFG]    set_mark_in = 0/0
+2026-12-31T12:57:19 05[CFG]    set_mark_out = 0/0
+2026-12-31T12:57:19 05[CFG]    label = (null)
+2026-12-31T12:57:19 05[CFG]    label_mode = system
+2026-12-31T12:57:19 05[CFG]    inactivity = 0
+2026-12-31T12:57:19 05[CFG]    proposals = ESP:AES_GCM_16_256/ECP_384/NO_EXT_SEQ
+2026-12-31T12:57:19 05[CFG]    local_ts = 10.77.1.1/32
+2026-12-31T12:57:19 05[CFG]    remote_ts = 10.77.2.1/32
+2026-12-31T12:57:19 05[CFG]    per_cpu_sas = 0
+2026-12-31T12:57:19 05[CFG]    hw_offload = no
+2026-12-31T12:57:19 05[CFG]    sha256_96 = 0
+2026-12-31T12:57:19 05[CFG]    copy_df = 1
+2026-12-31T12:57:19 05[CFG]    copy_ecn = 1
+2026-12-31T12:57:19 05[CFG]    copy_dscp = out
+2026-12-31T12:57:19 05[CFG]    icmp = 0
+2026-12-31T12:57:19 05[CFG]   version = 2
+2026-12-31T12:57:19 05[CFG]   local_addrs = 10.77.0.11
+2026-12-31T12:57:19 05[CFG]   remote_addrs = 10.77.0.12
+2026-12-31T12:57:19 05[CFG]   local_port = 500
+2026-12-31T12:57:19 05[CFG]   remote_port = 500
+2026-12-31T12:57:19 05[CFG]   send_certreq = 1
+2026-12-31T12:57:19 05[CFG]   send_cert = CERT_ALWAYS_SEND
+2026-12-31T12:57:19 05[CFG]   ocsp = OCSP_SEND_REPLY
+2026-12-31T12:57:19 05[CFG]   ppk_id = (null)
+2026-12-31T12:57:19 05[CFG]   ppk_required = 0
+2026-12-31T12:57:19 05[CFG]   mobike = 1
+2026-12-31T12:57:19 05[CFG]   aggressive = 0
+2026-12-31T12:57:19 05[CFG]   pull = 1
+2026-12-31T12:57:19 05[CFG]   dscp = 0x00
+2026-12-31T12:57:19 05[CFG]   encap = 0
+2026-12-31T12:57:19 05[CFG]   dpd_delay = 0
+2026-12-31T12:57:19 05[CFG]   dpd_timeout = 0
+2026-12-31T12:57:19 05[CFG]   fragmentation = 2
+2026-12-31T12:57:19 05[CFG]   childless = 0
+2026-12-31T12:57:19 05[CFG]   unique = UNIQUE_NO
+2026-12-31T12:57:19 05[CFG]   keyingtries = 1
+2026-12-31T12:57:19 05[CFG]   reauth_time = 0
+2026-12-31T12:57:19 05[CFG]   rekey_time = 14400
+2026-12-31T12:57:19 05[CFG]   over_time = 1440
+2026-12-31T12:57:19 05[CFG]   rand_time = 1440
+2026-12-31T12:57:19 05[CFG]   proposals = IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-31T12:57:19 05[CFG]   if_id_in = 0
+2026-12-31T12:57:19 05[CFG]   if_id_out = 0
+2026-12-31T12:57:19 05[CFG]   local:
+2026-12-31T12:57:19 05[CFG]    id = gateway.lab.invalid
+2026-12-31T12:57:19 05[CFG]    class = public key
+2026-12-31T12:57:19 05[CFG]    cert = O=open-lab, CN=gateway.lab.invalid
+2026-12-31T12:57:19 05[CFG]   remote:
+2026-12-31T12:57:19 05[CFG]    id = peer.lab.invalid
+2026-12-31T12:57:19 05[CFG]    class = public key
+2026-12-31T12:57:19 05[CFG] added vici connection: p3a4-6aa0892f
+2026-12-31T12:57:19 14[CFG] vici client 2 disconnected
+2026-12-31T12:57:23 10[CFG] vici client 3 connected
+2026-12-31T12:57:23 15[CFG] vici client 3 registered for: list-sa
+2026-12-31T12:57:23 08[CFG] vici client 3 requests: list-sas
+2026-12-31T12:57:23 12[CFG] vici client 3 disconnected
+2026-12-31T12:57:23 01[CFG] vici client 4 connected
+2026-12-31T12:57:23 13[CFG] vici client 4 registered for: list-conn
+2026-12-31T12:57:23 05[CFG] vici client 4 requests: list-conns
+2026-12-31T12:57:23 14[CFG] vici client 4 disconnected
+2026-12-31T12:57:23 10[CFG] vici client 5 connected
+2026-12-31T12:57:23 13[CFG] vici client 5 registered for: list-cert
+2026-12-31T12:57:23 08[CFG] vici client 5 requests: list-certs
+2026-12-31T12:57:23 01[CFG] vici client 5 disconnected
+2026-12-31T12:57:23 13[CFG] vici client 6 connected
+2026-12-31T12:57:23 07[CFG] vici client 6 registered for: list-cert
+2026-12-31T12:57:23 11[CFG] vici client 6 requests: list-certs
+2026-12-31T12:57:23 10[CFG] vici client 6 disconnected
+2026-12-31T12:57:23 06[CFG] vici client 7 connected
+2026-12-31T12:57:23 15[CFG] vici client 7 registered for: list-cert
+2026-12-31T12:57:23 08[CFG] vici client 7 requests: list-certs
+2026-12-31T12:57:23 01[CFG] vici client 7 disconnected
+2026-12-31T12:57:24 07[NET] <1> received packet: from 10.77.0.12[500] to 10.77.0.11[500] (296 bytes)
+2026-12-31T12:57:24 07[ENC] <1> parsed IKE_SA_INIT request 0 [ SA KE No N(NATD_S_IP) N(NATD_D_IP) N(FRAG_SUP) N(HASH_ALG) N(REDIR_SUP) ]
+2026-12-31T12:57:24 07[CFG] <1> looking for an IKEv2 config for 10.77.0.11...10.77.0.12
+2026-12-31T12:57:24 07[CFG] <1>   candidate: 10.77.0.11...10.77.0.12, prio 3124
+2026-12-31T12:57:24 07[CFG] <1> found matching ike config: 10.77.0.11...10.77.0.12 with prio 3124
+2026-12-31T12:57:24 07[IKE] <1> 10.77.0.12 is initiating IKE_SA (unnamed)[1]
+2026-12-31T12:57:24 07[CFG] <1> selecting proposal:
+2026-12-31T12:57:24 07[CFG] <1>   proposal matches
+2026-12-31T12:57:24 07[CFG] <1> received proposals: IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-31T12:57:24 07[CFG] <1> configured proposals: IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-31T12:57:24 07[CFG] <1> selected proposal: IKE:AES_GCM_16_256/PRF_HMAC_SHA2_384/ECP_384
+2026-12-31T12:57:24 07[CFG] <1> received supported signature hash algorithms: sha256 sha384 sha512 identity
+2026-12-31T12:57:24 07[CFG] <1> sending supported signature hash algorithms: sha256 sha384 sha512 identity
+2026-12-31T12:57:24 07[IKE] <1> sending cert request for "O=open-lab, CN=new-root"
+2026-12-31T12:57:24 07[IKE] <1> sending cert request for "O=open-lab, CN=old-root"
+2026-12-31T12:57:24 07[ENC] <1> generating IKE_SA_INIT response 0 [ SA KE No N(NATD_S_IP) N(NATD_D_IP) CERTREQ N(FRAG_SUP) N(HASH_ALG) N(CHDLESS_SUP) N(MULT_AUTH) ]
+2026-12-31T12:57:24 07[NET] <1> sending packet: from 10.77.0.11[500] to 10.77.0.12[500] (349 bytes)
+2026-12-31T12:57:24 05[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 05[ENC] <1> parsed IKE_AUTH request 1 [ EF(2/13) ]
+2026-12-31T12:57:24 05[ENC] <1> received fragment #2 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 05[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (533 bytes)
+2026-12-31T12:57:24 05[ENC] <1> parsed IKE_AUTH request 1 [ EF(13/13) ]
+2026-12-31T12:57:24 05[ENC] <1> received fragment #13 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 09[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 09[ENC] <1> parsed IKE_AUTH request 1 [ EF(3/13) ]
+2026-12-31T12:57:24 09[ENC] <1> received fragment #3 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 11[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 11[ENC] <1> parsed IKE_AUTH request 1 [ EF(4/13) ]
+2026-12-31T12:57:24 11[ENC] <1> received fragment #4 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 08[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 08[ENC] <1> parsed IKE_AUTH request 1 [ EF(5/13) ]
+2026-12-31T12:57:24 08[ENC] <1> received fragment #5 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 10[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 10[ENC] <1> parsed IKE_AUTH request 1 [ EF(7/13) ]
+2026-12-31T12:57:24 10[ENC] <1> received fragment #7 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 12[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 12[ENC] <1> parsed IKE_AUTH request 1 [ EF(6/13) ]
+2026-12-31T12:57:24 12[ENC] <1> received fragment #6 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 01[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 01[ENC] <1> parsed IKE_AUTH request 1 [ EF(8/13) ]
+2026-12-31T12:57:24 01[ENC] <1> received fragment #8 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 07[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 07[ENC] <1> parsed IKE_AUTH request 1 [ EF(10/13) ]
+2026-12-31T12:57:24 07[ENC] <1> received fragment #10 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 06[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 06[ENC] <1> parsed IKE_AUTH request 1 [ EF(9/13) ]
+2026-12-31T12:57:24 06[ENC] <1> fragmented IKE message exceeds the maximum packet size of 10000 bytes
+2026-12-31T12:57:24 13[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 13[ENC] <1> parsed IKE_AUTH request 1 [ EF(11/13) ]
+2026-12-31T12:57:24 13[ENC] <1> received fragment #11 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 14[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 14[ENC] <1> parsed IKE_AUTH request 1 [ EF(12/13) ]
+2026-12-31T12:57:24 14[ENC] <1> received fragment #12 of 13, waiting for complete IKE message
+2026-12-31T12:57:24 15[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:24 15[ENC] <1> parsed IKE_AUTH request 1 [ EF(1/13) ]
+2026-12-31T12:57:24 15[ENC] <1> received fragment #1 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 11[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 11[ENC] <1> parsed IKE_AUTH request 1 [ EF(1/13) ]
+2026-12-31T12:57:28 11[ENC] <1> received duplicate fragment #1
+2026-12-31T12:57:28 11[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (533 bytes)
+2026-12-31T12:57:28 11[ENC] <1> parsed IKE_AUTH request 1 [ EF(13/13) ]
+2026-12-31T12:57:28 11[ENC] <1> received fragment #13 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 12[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 12[ENC] <1> parsed IKE_AUTH request 1 [ EF(4/13) ]
+2026-12-31T12:57:28 12[ENC] <1> received fragment #4 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 10[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 10[ENC] <1> parsed IKE_AUTH request 1 [ EF(3/13) ]
+2026-12-31T12:57:28 10[ENC] <1> received fragment #3 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 05[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 05[ENC] <1> parsed IKE_AUTH request 1 [ EF(5/13) ]
+2026-12-31T12:57:28 05[ENC] <1> received fragment #5 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 07[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 07[ENC] <1> parsed IKE_AUTH request 1 [ EF(6/13) ]
+2026-12-31T12:57:28 07[ENC] <1> received fragment #6 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 09[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 09[ENC] <1> parsed IKE_AUTH request 1 [ EF(7/13) ]
+2026-12-31T12:57:28 09[ENC] <1> received fragment #7 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 06[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 06[ENC] <1> parsed IKE_AUTH request 1 [ EF(8/13) ]
+2026-12-31T12:57:28 06[ENC] <1> fragmented IKE message exceeds the maximum packet size of 10000 bytes
+2026-12-31T12:57:28 01[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 01[ENC] <1> parsed IKE_AUTH request 1 [ EF(9/13) ]
+2026-12-31T12:57:28 01[ENC] <1> received fragment #9 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 13[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 13[ENC] <1> parsed IKE_AUTH request 1 [ EF(10/13) ]
+2026-12-31T12:57:28 13[ENC] <1> received fragment #10 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 15[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 15[ENC] <1> parsed IKE_AUTH request 1 [ EF(11/13) ]
+2026-12-31T12:57:28 15[ENC] <1> received fragment #11 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 14[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 14[ENC] <1> parsed IKE_AUTH request 1 [ EF(12/13) ]
+2026-12-31T12:57:28 14[ENC] <1> received fragment #12 of 13, waiting for complete IKE message
+2026-12-31T12:57:28 08[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:28 08[ENC] <1> parsed IKE_AUTH request 1 [ EF(2/13) ]
+2026-12-31T12:57:28 08[ENC] <1> received fragment #2 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 11[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 11[ENC] <1> parsed IKE_AUTH request 1 [ EF(1/13) ]
+2026-12-31T12:57:35 11[ENC] <1> received fragment #1 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 11[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 11[ENC] <1> parsed IKE_AUTH request 1 [ EF(6/13) ]
+2026-12-31T12:57:35 11[ENC] <1> received fragment #6 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 15[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 15[ENC] <1> parsed IKE_AUTH request 1 [ EF(10/13) ]
+2026-12-31T12:57:35 15[ENC] <1> received duplicate fragment #10
+2026-12-31T12:57:35 06[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 06[ENC] <1> parsed IKE_AUTH request 1 [ EF(7/13) ]
+2026-12-31T12:57:35 06[ENC] <1> received fragment #7 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 07[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 07[ENC] <1> parsed IKE_AUTH request 1 [ EF(8/13) ]
+2026-12-31T12:57:35 07[ENC] <1> fragmented IKE message exceeds the maximum packet size of 10000 bytes
+2026-12-31T12:57:35 13[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 13[ENC] <1> parsed IKE_AUTH request 1 [ EF(9/13) ]
+2026-12-31T12:57:35 13[ENC] <1> received fragment #9 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 05[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 05[ENC] <1> parsed IKE_AUTH request 1 [ EF(4/13) ]
+2026-12-31T12:57:35 05[ENC] <1> received fragment #4 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 12[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 12[ENC] <1> parsed IKE_AUTH request 1 [ EF(2/13) ]
+2026-12-31T12:57:35 12[ENC] <1> received fragment #2 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 09[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 09[ENC] <1> parsed IKE_AUTH request 1 [ EF(5/13) ]
+2026-12-31T12:57:35 09[ENC] <1> received fragment #5 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 10[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 10[ENC] <1> parsed IKE_AUTH request 1 [ EF(3/13) ]
+2026-12-31T12:57:35 10[ENC] <1> received fragment #3 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 14[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 14[ENC] <1> parsed IKE_AUTH request 1 [ EF(11/13) ]
+2026-12-31T12:57:35 14[ENC] <1> received fragment #11 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 08[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:35 08[ENC] <1> parsed IKE_AUTH request 1 [ EF(12/13) ]
+2026-12-31T12:57:35 08[ENC] <1> received fragment #12 of 13, waiting for complete IKE message
+2026-12-31T12:57:35 01[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (533 bytes)
+2026-12-31T12:57:35 01[ENC] <1> parsed IKE_AUTH request 1 [ EF(13/13) ]
+2026-12-31T12:57:35 01[ENC] <1> received fragment #13 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 15[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 15[ENC] <1> parsed IKE_AUTH request 1 [ EF(2/13) ]
+2026-12-31T12:57:48 15[ENC] <1> received duplicate fragment #2
+2026-12-31T12:57:48 15[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (533 bytes)
+2026-12-31T12:57:48 15[ENC] <1> parsed IKE_AUTH request 1 [ EF(13/13) ]
+2026-12-31T12:57:48 15[ENC] <1> received duplicate fragment #13
+2026-12-31T12:57:48 06[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 06[ENC] <1> parsed IKE_AUTH request 1 [ EF(3/13) ]
+2026-12-31T12:57:48 06[ENC] <1> received duplicate fragment #3
+2026-12-31T12:57:48 13[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 13[ENC] <1> parsed IKE_AUTH request 1 [ EF(4/13) ]
+2026-12-31T12:57:48 13[ENC] <1> received duplicate fragment #4
+2026-12-31T12:57:48 07[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 07[ENC] <1> parsed IKE_AUTH request 1 [ EF(5/13) ]
+2026-12-31T12:57:48 07[ENC] <1> received duplicate fragment #5
+2026-12-31T12:57:48 05[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 05[ENC] <1> parsed IKE_AUTH request 1 [ EF(6/13) ]
+2026-12-31T12:57:48 05[ENC] <1> received fragment #6 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 12[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 12[ENC] <1> parsed IKE_AUTH request 1 [ EF(7/13) ]
+2026-12-31T12:57:48 12[ENC] <1> fragmented IKE message exceeds the maximum packet size of 10000 bytes
+2026-12-31T12:57:48 10[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 10[ENC] <1> parsed IKE_AUTH request 1 [ EF(8/13) ]
+2026-12-31T12:57:48 10[ENC] <1> received fragment #8 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 14[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 14[ENC] <1> parsed IKE_AUTH request 1 [ EF(9/13) ]
+2026-12-31T12:57:48 14[ENC] <1> received fragment #9 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 08[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 08[ENC] <1> parsed IKE_AUTH request 1 [ EF(10/13) ]
+2026-12-31T12:57:48 08[ENC] <1> received fragment #10 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 01[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 01[ENC] <1> parsed IKE_AUTH request 1 [ EF(11/13) ]
+2026-12-31T12:57:48 01[ENC] <1> received fragment #11 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 09[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 09[ENC] <1> parsed IKE_AUTH request 1 [ EF(12/13) ]
+2026-12-31T12:57:48 09[ENC] <1> received fragment #12 of 13, waiting for complete IKE message
+2026-12-31T12:57:48 11[NET] <1> received packet: from 10.77.0.12[4500] to 10.77.0.11[4500] (1248 bytes)
+2026-12-31T12:57:48 11[ENC] <1> parsed IKE_AUTH request 1 [ EF(1/13) ]
+2026-12-31T12:57:48 11[ENC] <1> received fragment #1 of 13, waiting for complete IKE message
+2026-12-31T12:57:54 15[JOB] <1> deleting half open IKE_SA (unnamed)[1] with 10.77.0.12 after timeout
+2026-12-31T13:00:09 13[CFG] vici client 8 connected
+2026-12-31T13:00:09 14[CFG] vici client 8 registered for: list-sa
+2026-12-31T13:00:09 09[CFG] vici client 8 requests: list-sas
+2026-12-31T13:00:09 08[CFG] vici client 8 disconnected
+2026-12-31T13:00:13 01[CFG] vici client 9 connected
+2026-12-31T13:00:13 01[CFG] vici client 9 registered for: list-sa
+2026-12-31T13:00:13 12[CFG] vici client 9 requests: list-sas
+2026-12-31T13:00:13 15[CFG] vici client 9 disconnected
+2026-12-31T13:00:13 13[CFG] vici client 10 connected
+2026-12-31T13:00:13 14[CFG] vici client 10 registered for: list-conn
+2026-12-31T13:00:13 09[CFG] vici client 10 requests: list-conns
+2026-12-31T13:00:13 08[CFG] vici client 10 disconnected
+2026-12-31T13:00:13 07[CFG] vici client 11 connected
+2026-12-31T13:00:13 01[CFG] vici client 11 registered for: list-cert
+2026-12-31T13:00:13 12[CFG] vici client 11 requests: list-certs
+2026-12-31T13:00:13 15[CFG] vici client 11 disconnected
+2026-12-31T13:00:13 13[CFG] vici client 12 connected
+2026-12-31T13:00:13 14[CFG] vici client 12 registered for: list-cert
+2026-12-31T13:00:13 09[CFG] vici client 12 requests: list-certs
+2026-12-31T13:00:13 08[CFG] vici client 12 disconnected
+2026-12-31T13:00:13 07[CFG] vici client 13 connected
+2026-12-31T13:00:13 01[CFG] vici client 13 registered for: list-cert
+2026-12-31T13:00:13 10[CFG] vici client 13 requests: list-certs
+2026-12-31T13:00:13 15[CFG] vici client 13 disconnected

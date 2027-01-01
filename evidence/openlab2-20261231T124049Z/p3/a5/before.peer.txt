@@ -1,0 +1,132 @@
+=== sas
+list-sas reply {}
+=== state
+=== policy
+src ::/0 dst ::/0 
+	socket in priority 0 ptype main 
+src ::/0 dst ::/0 
+	socket out priority 0 ptype main 
+src ::/0 dst ::/0 
+	socket in priority 0 ptype main 
+src ::/0 dst ::/0 
+	socket out priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket in priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket out priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket in priority 0 ptype main 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket out priority 0 ptype main 
+=== conns
+list-conn event {p3a5-5906220f {local_addrs=[10.77.0.12] remote_addrs=[10.77.0.11] local_port=500 remote_port=500 version=IKEv2 reauth_time=0 rekey_time=14400 unique=UNIQUE_NO proposals {0 {encr=[AES_GCM_16_256] prf=[PRF_HMAC_SHA2_384] ke=[ECP_384]}} local-1 {id=peer.lab.invalid class=public key groups=[] cert_policy=[] certs=[O=open-lab, CN=peer.lab.invalid] cacerts=[]} remote-1 {id=gateway.lab.invalid class=public key groups=[] cert_policy=[] certs=[] cacerts=[O=open-lab, CN=gateway-ca]} children {p3a5-5906220f {mode=TUNNEL rekey_time=3600 rekey_bytes=0 rekey_packets=0 dpd_action=none close_action=none esp_proposals {0 {encr=[AES_GCM_16_256] ke=[ECP_384] sn=[NO_EXT_SEQ]}} ah_proposals {} local-ts=[10.77.2.1/32] remote-ts=[10.77.1.1/32]}}}}
+list-conns reply {}
+=== certs
+-----BEGIN CERTIFICATE-----
+MIIB1DCCAXqgAwIBAgIUWZcqglyfhiJLjKt1o3a73rSZGiIwCgYIKoZIzj0EAwIw
+JzERMA8GA1UECgwIb3Blbi1sYWIxEjAQBgNVBAMMCW9sZC1pbnRlcjAeFw0yNjEy
+MzExMTU0MDBaFw0yNzAxMDIxMjU0MDBaMC4xETAPBgNVBAoMCG9wZW4tbGFiMRkw
+FwYDVQQDDBBwZWVyLmxhYi5pbnZhbGlkMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcD
+QgAEYCINExkB0lL37JsDsx0pH7s5a7JIUfB0q/xtLDRO0FqsmuLlfc6IS8GZxXHY
+eKOrfQlx3IQeRAOOmFKIh3Gq96N9MHswHQYDVR0OBBYEFNIsq0LA5QV3iklRNzNy
+LVRuDzdkMB8GA1UdIwQYMBaAFEPs43GwLE4ifwT4y4wIWCvviGULMBsGA1UdEQQU
+MBKCEHBlZXIubGFiLmludmFsaWQwDgYDVR0PAQH/BAQDAgeAMAwGA1UdEwEB/wQC
+MAAwCgYIKoZIzj0EAwIDSAAwRQIgKa+zES8oorFgXq8U597AchwZk32fKLdsodpf
+aumsULcCIQDbI8ElEtWKWGwDIWhRSFiZUVZJEaAf6AWw5dcD1bDIdA==
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIBlDCCATqgAwIBAgIUVO1LOOCjPqM/H84YXELgAfapJacwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjMxMTI1NDAwWhcNMjcwMTA3MTI1NDAwWjAoMREwDwYDVQQKDAhvcGVuLWxhYjET
+MBEGA1UEAwwKZ2F0ZXdheS1jYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABFjr
+Tj6Wg5ncoMCm69+hNzh6a8w73zCPWDLKH7tD3BnkF5Pkxfi+H9tCBz63TKyAWBdA
+3MaPTfSUiIS2/HeTEDSjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBTOvYGQHMQGhEhInvXJmaLRqQa5GTAKBggqhkjOPQQDAgNI
+ADBFAiEArYc19Ty8flvrX2zi0L5ysDy9BCqhC5R4x4aDYjFgnfICIGlE8Q6CtkW3
+XUbmyIWCpKhKNw3QBaPo9VkOSuL8irR6
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIBtTCCAVugAwIBAgIUQNla9Hsb9bbxWfIFx8hJ9A4g8TcwCgYIKoZIzj0EAwIw
+JjERMA8GA1UECgwIb3Blbi1sYWIxETAPBgNVBAMMCG9sZC1yb290MB4XDTI2MTIz
+MTEyNTQwMFoXDTI3MDEwNjEyNTQwMFowJzERMA8GA1UECgwIb3Blbi1sYWIxEjAQ
+BgNVBAMMCW9sZC1pbnRlcjBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABFUVZWhA
+c99h3c5OcNNCd/mBjFHgLIX3TCexuqlLnrJJRHgs/RiqFJch4l1fx86k3tICWqma
+c3WMJLW2IxQz7qCjZjBkMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBRD7ONxsCxOIn8E+MuMCFgr74hlCzAfBgNVHSMEGDAWgBSM
+8oI1RnzsWTz32RTE6d0rUVDwojAKBggqhkjOPQQDAgNIADBFAiBAvjppi6b53EGX
+n5DCKfXQKG181XK0l4ZJjIRIH84KHAIhAJyql3A0mSkFinskEM6jfdoekD5VWwqQ
+2xR2+sL2+Ocw
+-----END CERTIFICATE-----
+=== certlist
+
+List of X.509 End Entity Certificates
+
+  subject:  "O=open-lab, CN=peer.lab.invalid"
+  issuer:   "O=open-lab, CN=old-inter"
+  validity:  not before Dec 31 11:54:00 2026, ok
+             not after  Jan 02 12:54:00 2027, ok (expires in 47 hours)
+  serial:    59:97:2a:82:5c:9f:86:22:4b:8c:ab:75:a3:76:bb:de:b4:99:1a:22
+  altNames:  peer.lab.invalid
+  flags:     
+  authkeyId: 43:ec:e3:71:b0:2c:4e:22:7f:04:f8:cb:8c:08:58:2b:ef:88:65:0b
+  subjkeyId: d2:2c:ab:42:c0:e5:05:77:8a:49:51:37:33:72:2d:54:6e:0f:37:64
+  pubkey:    ECDSA 256 bits, has private key
+  curve:     prime256v1
+  keyid:     33:3e:8c:f7:5f:e3:9c:e8:e6:9b:dc:bb:65:73:f7:c5:47:42:de:7a
+  subjkey:   d2:2c:ab:42:c0:e5:05:77:8a:49:51:37:33:72:2d:54:6e:0f:37:64
+
+List of X.509 CA Certificates
+
+  subject:  "O=open-lab, CN=gateway-ca"
+  issuer:   "O=open-lab, CN=gateway-ca"
+  validity:  not before Dec 31 12:54:00 2026, ok
+             not after  Jan 07 12:54:00 2027, ok (expires in 6 days)
+  serial:    54:ed:4b:38:e0:a3:3e:a3:3f:1f:ce:18:5c:42:e0:01:f6:a9:25:a7
+  flags:     CA CRLSign self-signed 
+  subjkeyId: ce:bd:81:90:1c:c4:06:84:48:48:9e:f5:c9:99:a2:d1:a9:06:b9:19
+  pubkey:    ECDSA 256 bits
+  curve:     prime256v1
+  keyid:     c5:f0:de:13:fc:1a:6e:d1:79:2e:3b:34:f1:6c:61:09:20:4f:20:5c
+  subjkey:   ce:bd:81:90:1c:c4:06:84:48:48:9e:f5:c9:99:a2:d1:a9:06:b9:19
+
+  subject:  "O=open-lab, CN=old-inter"
+  issuer:   "O=open-lab, CN=old-root"
+  validity:  not before Dec 31 12:54:00 2026, ok
+             not after  Jan 06 12:54:00 2027, ok (expires in 5 days)
+  serial:    40:d9:5a:f4:7b:1b:f5:b6:f1:59:f2:05:c7:c8:49:f4:0e:20:f1:37
+  flags:     CA CRLSign 
+  pathlen:   0
+  authkeyId: 8c:f2:82:35:46:7c:ec:59:3c:f7:d9:14:c4:e9:dd:2b:51:50:f0:a2
+  subjkeyId: 43:ec:e3:71:b0:2c:4e:22:7f:04:f8:cb:8c:08:58:2b:ef:88:65:0b
+  pubkey:    ECDSA 256 bits
+  curve:     prime256v1
+  keyid:     83:59:e6:31:fc:e5:7d:8f:bc:60:9a:ac:1b:72:1d:c8:f5:07:61:45
+  subjkey:   43:ec:e3:71:b0:2c:4e:22:7f:04:f8:cb:8c:08:58:2b:ef:88:65:0b
+=== cas
+-----BEGIN CERTIFICATE-----
+MIIBlDCCATqgAwIBAgIUVO1LOOCjPqM/H84YXELgAfapJacwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjMxMTI1NDAwWhcNMjcwMTA3MTI1NDAwWjAoMREwDwYDVQQKDAhvcGVuLWxhYjET
+MBEGA1UEAwwKZ2F0ZXdheS1jYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABFjr
+Tj6Wg5ncoMCm69+hNzh6a8w73zCPWDLKH7tD3BnkF5Pkxfi+H9tCBz63TKyAWBdA
+3MaPTfSUiIS2/HeTEDSjQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBTOvYGQHMQGhEhInvXJmaLRqQa5GTAKBggqhkjOPQQDAgNI
+ADBFAiEArYc19Ty8flvrX2zi0L5ysDy9BCqhC5R4x4aDYjFgnfICIGlE8Q6CtkW3
+XUbmyIWCpKhKNw3QBaPo9VkOSuL8irR6
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIBtTCCAVugAwIBAgIUQNla9Hsb9bbxWfIFx8hJ9A4g8TcwCgYIKoZIzj0EAwIw
+JjERMA8GA1UECgwIb3Blbi1sYWIxETAPBgNVBAMMCG9sZC1yb290MB4XDTI2MTIz
+MTEyNTQwMFoXDTI3MDEwNjEyNTQwMFowJzERMA8GA1UECgwIb3Blbi1sYWIxEjAQ
+BgNVBAMMCW9sZC1pbnRlcjBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABFUVZWhA
+c99h3c5OcNNCd/mBjFHgLIX3TCexuqlLnrJJRHgs/RiqFJch4l1fx86k3tICWqma
+c3WMJLW2IxQz7qCjZjBkMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBRD7ONxsCxOIn8E+MuMCFgr74hlCzAfBgNVHSMEGDAWgBSM
+8oI1RnzsWTz32RTE6d0rUVDwojAKBggqhkjOPQQDAgNIADBFAiBAvjppi6b53EGX
+n5DCKfXQKG181XK0l4ZJjIRIH84KHAIhAJyql3A0mSkFinskEM6jfdoekD5VWwqQ
+2xR2+sL2+Ocw
+-----END CERTIFICATE-----
+=== cafiles
+dd09bca41d7640ec25e398ee70a3e1449a77f9c99f4b121a754571933618fbab gateway-ca.crt
+c0ac243ab074fb2c375bcf83d4c286796cfb5172f553a0ca25e361c573ff9cbd old-inter.crt
+=== end

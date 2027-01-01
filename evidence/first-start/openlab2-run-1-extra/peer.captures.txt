@@ -1,0 +1,4 @@
+total 8
+drwxrwxrwt 2 root root 4096 2026-12-31 11:38:52.918448004 +0000 .
+drwxr-xr-x 1 root root 4096 2026-12-31 11:38:52.918448004 +0000 ..
+list ended with 0

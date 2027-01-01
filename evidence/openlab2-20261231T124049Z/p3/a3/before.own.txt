@@ -1,0 +1,11 @@
+sha256=935e6f792ade28c884d4b41d4a86ce0218bd4b5cc43c555428445d0979856df4
+serial=610EFE663D68F40D72D5F0895CA86F29D60A4E43
+issuer=CN=new-inter,O=open-lab
+subject=CN=peer.lab.invalid,O=open-lab
+notBefore=Dec 31 11:54:00 2026 GMT
+notAfter=Jan  2 12:54:00 2027 GMT
+X509v3 Subject Alternative Name: 
+DNS:peer.lab.invalid
+public-key-sha256=debe61f194fa54ac2dce766347e1043ed7ae860bc1a253ebd12304c734d63b4e
+algorithm=ML-DSA-65
+private-key=matches

@@ -1,0 +1,15 @@
+=== sas
+list-sa event {p1a6-b4ae3217 {uniqueid=1 version=2 state=ESTABLISHED local-host=10.77.0.12 local-port=4500 local-id=peer.lab.invalid remote-host=10.77.0.11 remote-port=4500 remote-id=gateway.lab.invalid initiator=yes initiator-spi=ede03e46c6134541 responder-spi=9b00be28893923a1 encr-alg=AES_GCM_16 encr-keysize=256 prf-alg=PRF_HMAC_SHA2_384 dh-group=ECP_384 established=10 rekey-time=13009 child-sas {p1a6-b4ae3217-1 {name=p1a6-b4ae3217 uniqueid=1 reqid=1 state=INSTALLED mode=TUNNEL protocol=ESP spi-in=c893b317 spi-out=cfe978c3 encr-alg=AES_GCM_16 encr-keysize=256 bytes-in=0 packets-in=0 bytes-out=0 packets-out=0 rekey-time=3269 life-time=3950 install-time=11 local-ts=[10.77.2.1/32] remote-ts=[10.77.1.1/32]}}}}
+list-sas reply {}
+=== state
+src 10.77.0.12 dst 10.77.0.11
+	proto esp spi 0xcfe978c3 reqid 1 mode tunnel
+	replay-window 0 flag af-unspec
+	aead rfc4106(gcm(aes)) <<Keys hidden>> 128
+	anti-replay context: seq 0x0, oseq 0x0, bitmap 0x00000000
+src 10.77.0.11 dst 10.77.0.12
+	proto esp spi 0xc893b317 reqid 1 mode tunnel
+	replay-window 32 flag af-unspec
+	aead rfc4106(gcm(aes)) <<Keys hidden>> 128
+	anti-replay context: seq 0x0, oseq 0x0, bitmap 0x00000000
+=== end

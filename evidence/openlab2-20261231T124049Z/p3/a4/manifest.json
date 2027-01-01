@@ -1,0 +1,73 @@
+{
+ "attempt": 4,
+ "tag": "p3a4-6aa0892f",
+ "setup": [
+  [
+   "gw",
+   "--load-all",
+   "--clear"
+  ],
+  [
+   "peer",
+   "--load-all",
+   "--clear"
+  ]
+ ],
+ "steps": [
+  {
+   "step": 0,
+   "start": "2026-12-31T12:57:23.276500Z",
+   "commands": [
+    [
+     "peer",
+     "--initiate",
+     "--child",
+     "p3a4-6aa0892f",
+     "--timeout",
+     "200"
+    ]
+   ],
+   "gw_log_line": 128,
+   "peer_log_line": 133,
+   "wait": {
+    "ended": "nothing",
+    "seconds": 0.2,
+    "readings": 1
+   },
+   "end": "2026-12-31T13:00:14.896403Z"
+  }
+ ],
+ "records": {
+  "0.capture.txt": "98220932554cc033eba267eef4b2b5bbbbeb46e1ae2887254d1d06f78990b5aa",
+  "0.cmd": "4d54115061f05616eee861b42978ea77cbf1aa6fa7dfb35ac90a08d44f2aeefa",
+  "0.gw.txt": "a5e79a733a7f73694261af1ca2c3ab42955bbfaa509a4d666d1883214e153143",
+  "0.pcap": "af6f8c37c114986115189dc982b481b5100de5e0e128b47d729549bcd578221b",
+  "0.peer.txt": "e762faeb1b0a51ea7fbfab4ab11180c7d5dce972bd47f25adf9414ea7b921fc8",
+  "0.ping": "9b7dfe647c2e7ff6862ffd469f0707ac5c0db213741d6e823ced8b77dba8638b",
+  "after.gw.conf": "9b49e82a010762fe13d8f21b99e9450101d417a37c7b8ae3ec20a817dff7ad9f",
+  "after.gw.settings": "45f8759882bf822b32cbd7e544ba6ae2cb3f8a86cac9ca69cff83514dbb4457b",
+  "after.peer.conf": "38665fa1f132daced9fae10bf12cf472c8b54648fa0751905c01fc1418e82f11",
+  "after.peer.settings": "a9064be0fc4c6d46ca9dd813de21dc87d3915382b93fcc5f4863618d9b3e1f02",
+  "before.gw.conf": "9b49e82a010762fe13d8f21b99e9450101d417a37c7b8ae3ec20a817dff7ad9f",
+  "before.gw.settings": "45f8759882bf822b32cbd7e544ba6ae2cb3f8a86cac9ca69cff83514dbb4457b",
+  "before.gw.txt": "a5e79a733a7f73694261af1ca2c3ab42955bbfaa509a4d666d1883214e153143",
+  "before.own.txt": "7cca589b0441fd55465a92da01746833c8157a45722980bf1507c71d1add8fb5",
+  "before.peer.conf": "38665fa1f132daced9fae10bf12cf472c8b54648fa0751905c01fc1418e82f11",
+  "before.peer.settings": "a9064be0fc4c6d46ca9dd813de21dc87d3915382b93fcc5f4863618d9b3e1f02",
+  "before.peer.txt": "e762faeb1b0a51ea7fbfab4ab11180c7d5dce972bd47f25adf9414ea7b921fc8",
+  "before.ping": "d48bf4af8f95f2304da232961497770c160cd8285eccac02897f2c195b1c1c2e",
+  "gw.log": "cd727f9cec149001f7667c974eac59a9b708db39abd473f735fa4a7205f24757",
+  "peer.log": "d79a92b67993bfd6087ad07e1b0aec73280e05c6cbf20070b9993a3c019fcc54",
+  "settled.gw.txt": "3f01a435559dcda8244dbd4cfef93203ebe14ad019074711d4be7753ed7971a4",
+  "settled.peer.txt": "3f01a435559dcda8244dbd4cfef93203ebe14ad019074711d4be7753ed7971a4"
+ },
+ "run": "openlab2-20261231T124049Z",
+ "image": "sha256:7d9d0c24a36c9233e88b2e43257f8b06ab44dd411191daf7a92737a9eccddb3f",
+ "revision": "7c24c2b1f9c5e19dd39979221b6478958eace9bb",
+ "code": {
+  "run.py": "8f7fa27ab1478dd4bff602bd207f104bce4226c6bed5ae3f7ce9e3b4a7fa6eb0",
+  "analyse.py": "ff3df22f0998da5fd91405ed0ac822925b1ae6cb13be4743e402f315dc5cd9c8",
+  "lab-node.sh": "2ce59efa40f732faee65643f9e5f2844cb011931761a1cd08a077c8cf0ca6f19"
+ },
+ "pass": 3
+}

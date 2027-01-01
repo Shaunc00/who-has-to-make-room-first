@@ -1,0 +1,13 @@
+Open lab 2, tool check with the throwaway key, 2026-12-29T12:22:04Z
+Host: Darwin arm64
+Docker: 29.2.1 on linux/arm64, kernel 6.12.69-linuxkit
+Lab image: sha256:7d9d0c24a36c9233e88b2e43257f8b06ab44dd411191daf7a92737a9eccddb3f
+Software: strongSwan 6.2.0, OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+Plugins on openlab2-pre-gateway: charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+Plugins on openlab2-pre-peer: charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+PASS: traffic is blocked without a tunnel
+PASS: one tunnel at both ends, its keys are in the Linux kernel, 5 of 5 pings, 5 packets each way
+PASS: IKE keys renewed: 078457852f6596f6/d0d9dd7f7ac0701f became 8f3a92c74ad0235a/7fb9257163a21bb1, IPsec identifiers stayed cb8ce8ff/c134e2fb, 5 more pings and packets each way
+PASS: the capture shows 20 encrypted packets and only the first sign-in
+PASS: traffic is blocked again after the tunnel closes, and the kernel holds no keys
+RESULT: QUALIFIED with Linux kernel IPsec

@@ -1,0 +1,11 @@
+charon {
+  load = openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown
+  plugins { vici { socket = unix:///run/lab.vici } }
+  filelog { main { path = /var/log/lab-charon.log
+    flush_line = yes
+    time_format = %Y-%m-%dT%H:%M:%S
+    default = 1
+    cfg = 2
+    ike_name = yes } }
+}
+swanctl { load = openssl pem pkcs1 pkcs8 x509 pubkey nonce random }

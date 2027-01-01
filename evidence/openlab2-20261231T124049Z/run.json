@@ -1,0 +1,61 @@
+{
+ "run": "openlab2-20261231T124049Z",
+ "test_only": false,
+ "revision": "7c24c2b1f9c5e19dd39979221b6478958eace9bb",
+ "started": "2026-12-31T12:40:49.415463Z",
+ "image": "sha256:7d9d0c24a36c9233e88b2e43257f8b06ab44dd411191daf7a92737a9eccddb3f",
+ "docker": "29.2.1 on linux/arm64, kernel 6.12.69-linuxkit",
+ "host": "Darwin arm64",
+ "software": [
+  "strongSwan 6.2.0 swanctl",
+  "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+  "tcpdump version 4.99.5"
+ ],
+ "plugins": {
+  "p1 gw": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ],
+  "p1 peer": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ],
+  "p2 gw": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ],
+  "p2 peer": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ],
+  "p3 gw": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ],
+  "p3 peer": [
+   "charon openssl pem pkcs1 pkcs8 x509 constraints pubkey nonce random drbg kdf hmac sha2 aes gcm kernel-netlink socket-default vici updown"
+  ]
+ },
+ "events": [
+  "2026-12-31T12:41:01.251444Z Pass 1, attempt 1: recorded",
+  "2026-12-31T12:41:10.607686Z Pass 1, attempt 2: recorded",
+  "2026-12-31T12:44:08.100518Z Pass 1, attempt 3: recorded",
+  "2026-12-31T12:47:04.422233Z Pass 1, attempt 4: recorded",
+  "2026-12-31T12:47:13.908186Z Pass 1, attempt 5: recorded",
+  "2026-12-31T12:47:24.507431Z Pass 1, attempt 6: recorded",
+  "2026-12-31T12:47:35.576270Z Pass 2, attempt 1: recorded",
+  "2026-12-31T12:47:44.861638Z Pass 2, attempt 2: recorded",
+  "2026-12-31T12:50:42.151588Z Pass 2, attempt 3: recorded",
+  "2026-12-31T12:53:38.440253Z Pass 2, attempt 4: recorded",
+  "2026-12-31T12:53:48.994357Z Pass 2, attempt 5: recorded",
+  "2026-12-31T12:53:59.488909Z Pass 2, attempt 6: recorded",
+  "2026-12-31T12:54:10.772115Z Pass 3, attempt 1: recorded",
+  "2026-12-31T12:54:20.169664Z Pass 3, attempt 2: recorded",
+  "2026-12-31T12:57:17.727098Z Pass 3, attempt 3: recorded",
+  "2026-12-31T13:00:15.335072Z Pass 3, attempt 4: recorded",
+  "2026-12-31T13:00:24.907943Z Pass 3, attempt 5: recorded",
+  "2026-12-31T13:00:34.536011Z Pass 3, attempt 6: recorded"
+ ],
+ "code": {
+  "run.py": "8f7fa27ab1478dd4bff602bd207f104bce4226c6bed5ae3f7ce9e3b4a7fa6eb0",
+  "analyse.py": "ff3df22f0998da5fd91405ed0ac822925b1ae6cb13be4743e402f315dc5cd9c8",
+  "lab-node.sh": "2ce59efa40f732faee65643f9e5f2844cb011931761a1cd08a077c8cf0ca6f19"
+ },
+ "ended": "2026-12-31T13:00:35.007572Z",
+ "complete": true
+}

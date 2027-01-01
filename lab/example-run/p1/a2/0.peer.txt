@@ -1,0 +1,251 @@
+=== sas
+list-sa event {p1a2-6486eab2 {uniqueid=1 version=2 state=ESTABLISHED local-host=10.77.0.12 local-port=4500 local-id=peer.lab.invalid remote-host=10.77.0.11 remote-port=4500 remote-id=gateway.lab.invalid initiator=yes initiator-spi=24592fb8acae2341 responder-spi=8f632a0bdf3bdd00 encr-alg=AES_GCM_16 encr-keysize=256 prf-alg=PRF_HMAC_SHA2_384 dh-group=ECP_384 established=29 rekey-time=13405 child-sas {p1a2-6486eab2-1 {name=p1a2-6486eab2 uniqueid=1 reqid=1 state=INSTALLED mode=TUNNEL protocol=ESP spi-in=c704a1ea spi-out=c9dfde16 encr-alg=AES_GCM_16 encr-keysize=256 bytes-in=420 packets-in=5 use-in=13 bytes-out=420 packets-out=5 use-out=13 rekey-time=3472 life-time=3931 install-time=29 local-ts=[10.77.2.1/32] remote-ts=[10.77.1.1/32]}}}}
+list-sas reply {}
+=== state
+src 10.77.0.12 dst 10.77.0.11
+	proto esp spi 0xc9dfde16 reqid 1 mode tunnel
+	replay-window 0 flag af-unspec
+	aead rfc4106(gcm(aes)) <<Keys hidden>> 128
+	lastused 2026-12-31 01:10:15
+	anti-replay context: seq 0x0, oseq 0x5, bitmap 0x00000000
+src 10.77.0.11 dst 10.77.0.12
+	proto esp spi 0xc704a1ea reqid 1 mode tunnel
+	replay-window 32 flag af-unspec
+	aead rfc4106(gcm(aes)) <<Keys hidden>> 128
+	lastused 2026-12-31 01:10:15
+	anti-replay context: seq 0x5, oseq 0x0, bitmap 0x0000001f
+=== policy
+src 10.77.2.1/32 dst 10.77.1.1/32 
+	dir out priority 367231 
+	tmpl src 10.77.0.12 dst 10.77.0.11
+		proto esp spi 0xc9dfde16 reqid 1 mode tunnel
+src 10.77.1.1/32 dst 10.77.2.1/32 
+	dir fwd priority 367231 
+	tmpl src 10.77.0.11 dst 10.77.0.12
+		proto esp reqid 1 mode tunnel
+src 10.77.1.1/32 dst 10.77.2.1/32 
+	dir in priority 367231 
+	tmpl src 10.77.0.11 dst 10.77.0.12
+		proto esp reqid 1 mode tunnel
+src ::/0 dst ::/0 
+	socket in priority 0 
+src ::/0 dst ::/0 
+	socket out priority 0 
+src ::/0 dst ::/0 
+	socket in priority 0 
+src ::/0 dst ::/0 
+	socket out priority 0 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket in priority 0 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket out priority 0 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket in priority 0 
+src 0.0.0.0/0 dst 0.0.0.0/0 
+	socket out priority 0 
+=== conns
+list-conn event {p1a2-6486eab2 {local_addrs=[10.77.0.12] remote_addrs=[10.77.0.11] local_port=500 remote_port=500 version=IKEv2 reauth_time=0 rekey_time=14400 unique=UNIQUE_NO proposals {0 {encr=[AES_GCM_16_256] prf=[PRF_HMAC_SHA2_384] ke=[ECP_384]}} local-1 {id=peer.lab.invalid class=public key groups=[] cert_policy=[] certs=[O=open-lab, CN=peer.lab.invalid] cacerts=[]} remote-1 {id=gateway.lab.invalid class=public key groups=[] cert_policy=[] certs=[] cacerts=[O=open-lab, CN=gateway-ca]} children {p1a2-6486eab2 {mode=TUNNEL rekey_time=3600 rekey_bytes=0 rekey_packets=0 dpd_action=none close_action=none esp_proposals {0 {encr=[AES_GCM_16_256] ke=[ECP_384] sn=[NO_EXT_SEQ]}} ah_proposals {} local-ts=[10.77.2.1/32] remote-ts=[10.77.1.1/32]}}}}
+list-conns reply {}
+=== certs
+-----BEGIN CERTIFICATE-----
+MIIB3TCCAYKgAwIBAgIUQBtYW99c4sekiFxoVmgZpmq0E3cwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjMxMDAwMTA1WhcNMjcwMTAyMDEwMTA1WjAxMREwDwYDVQQKDAhvcGVuLWxhYjEc
+MBoGA1UEAwwTZ2F0ZXdheS5sYWIuaW52YWxpZDBZMBMGByqGSM49AgEGCCqGSM49
+AwEHA0IABNNmbOxHNATjF3peE4rI6pBrFDd14h7qJWxr8eCR+O0ZTivZW7VmBL1z
+KmnIV4G0Q5dvtrAk8nfoAeECnrMAgm2jgYAwfjAdBgNVHQ4EFgQUTpk2OIgvWVUT
+zOuSfeqzrhY4V9EwHwYDVR0jBBgwFoAUCZNWz1uxv3wW9+E2tVXPdbJ6nGQwHgYD
+VR0RBBcwFYITZ2F0ZXdheS5sYWIuaW52YWxpZDAOBgNVHQ8BAf8EBAMCB4AwDAYD
+VR0TAQH/BAIwADAKBggqhkjOPQQDAgNJADBGAiEArLmaoglYvBCuOVeNlIjYkhzi
+kS5yu75IcGOoaKnxMUQCIQDU+ZDEu/pJHhOMr6cjizgqyyTpG2knCm4Ss5G5lDdI
+Wg==
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIV2DCCCNWgAwIBAgIUBsOvNdSTh16LKCNmsZRVx2grHN0wCwYJYIZIAWUDBAMS
+MCYxETAPBgNVBAoMCG9wZW4tbGFiMREwDwYDVQQDDAhuZXctcm9vdDAeFw0yNjEy
+MzEwMDAxMDVaFw0yNzAxMDIwMTAxMDVaMC4xETAPBgNVBAoMCG9wZW4tbGFiMRkw
+FwYDVQQDDBBwZWVyLmxhYi5pbnZhbGlkMIIHsjALBglghkgBZQMEAxIDggehACRm
+rlWNpfrfHLyNqHYad7HXxXvayKHV+sea690CjolkPSl85EqxtdocQmlVuURBDuM7
+BzNsL8S6UbnfgNPe2jV1u8TSeaibbKDWuoWq00GFqwutkg6BsqCKIPb2gvYvGv17
+4EWsNh9BfmjuW5DwTrofXmEXp8ZEUqQfv3Tb95AiXLdlsNbXmRq2vDLErcUgWqCW
+s5Iq5Bl1UqPVnUlPGaelry2acyDmn30xVw87ULu3h/+2SlZZeqeLk/LwyPTw2YGO
+m/2da6/ToIrmJQiYJJynMfmVzvwSyUQLdi05YVbbRaIotTtFGFG09Jy1QFvUeEMM
+7O9sZ+5OWZW7DPxaos5e4b+B5n0zNLdCOpjVCvII7KXY4JMjgKPCwKp+rhdq6sZy
+aoYmzyGwg43mBfhSuIJ/8j4V6LzfLcf+Vv4qaZ7Qua72ERe7nXGk+8Cs4XV911zN
+fEftTc1hTzmX4trgG/TzoyXD7GfeKR6gxJMfTxTjVd8W38xexfUCdhdJwck0apd5
+21DNtubNU79rwSumeq8Yl8Bjea0uE66s4PM0jkKzjnpBCSC5cJ11GDXx2+dCHguG
+JEP2je/jgYzGpGM+jyOJyx3k0nEevx85BcLe8XXlxOvi4QPDDq9lTu9J6iAAeAJh
+bZriig/9u3AHZLXtjGPF6H740dN0ygaGd4QliTFZrcNyw+8C9yU7k3yCN5+nCaWp
+jNGMBI91LQ6RMW4tVzByRe5QLf6WAyhsPoqcLmteWZSieaUrON/ikWPgvU/LpHC/
+pVr9hhHym5YEn8zeWN/PVX+ci8jPxW0NJjvhx151Hcsn85DUw0zPaDtYWnqC8H4n
+Gvy5KwjA+ZwSQf/qv7WSpay43zKXMxKFAzUTZz/HMxMgsMs5MZBV8miChGJrQRir
+6joQHOFrk6xQl24TLjgi6f2PMoMlwBonvcXjyY5gC5TjE+cE7CFL5wDGk2ITCQO/
++ljucia1MxyNOrBmMGDuz2k4iPQxxmXZyMGpzYc/i/dDco6326IWLLncDYR1QNLX
++t7thGo9ApqrOPCX3qrXm7Ibi1trxzU1ma3H6Cf+qSK5xRE7a3OSzljh17ba7VHa
+y/ZoR6zo9RmHwiHOACMTWIx+hlFy1z5jQUZoVulXl9z9rPv2LiuQRJz2wuRyC38+
+SOIUIiJ6I4oLV7lADAPcYIc7uAKguTbk3S6knGSXGOUYatkpstc7dCmExQLyN7hG
+rPjanO7x8RpdKS6dSTH79xoGRqW7AiW+96qd61s0xJBhdXBxRzTZS5mfQigiEMfb
+Mtf2aMcv4i/KKfY8gnUQqjocf1zk42HTocC/GEvVQQhuobtZ8GDDf046ZUJhUMbT
+OtPRlDtQGiDnz824XGsTSQkcCz5pDhPdsk3bj7a4d+iX63JFJ1sjuUjQlvztNQ64
+ZdN2rPrhhubQAFJ9/QxvBhtaiaWLNeXYWjdt7VqqCFTUql329RW5vZUvHA5XOaAG
+BZ3UK3IU7WLT/7ho0RT5kcGD9s7H4OBTavuKTeDDSyU4X7wD/DhlUm5nbB8F5l5W
+0Zs6tIWtmvDqWKEZI1PxOn1dKHGLaSuhG6AN7WbAXDqJu8g58b7xWkK8ox40MrCK
+x+iGaGYCkOAZA35rck0VP4Ux25diUTCwlh48G3xMl7VXO4D8NgEPcmxm4cVjqWTf
+rysGeO82xThHPiTwVvjyiJVl+82KTTTD0Qq5xWIk5fVzQCIl/o0ZW5WHuR6ltiLZ
+95JtqtRK7Ziq9EKEiE+ISfPTNTzaKYCFXLvUErzCpGdfMzSsCsrP996FvJy2qw/M
+X5YePxQDZfENB+sB4EuCt5bAmVO5IEa4CpgVFZFOrzE/dSAwa4Txpq2ODdSfm8by
+j6DXPsOMSeObg5FsoVIpy451BQpetcvfum2vZbnNdeLXy/iwffUMSWPTnq+S86OL
+iNJWRVK22beXoGYA/Ze0X/40sbtEk5QrRVQezVsigWHSQezcFLhmREWF2sRB3M+X
+wML+a5opZY8Yl6NbhtBEMVDKF2dSGe7UoMUWT7GXhsfxF5fxHXfJVsaJWBtmmc8M
+24oLaixeqRtyS5dsGMLZ1ArZqNcQQGxgd4hmEwebcHZG2lwJIFkTpTOkSf4fTUk6
+9j1AJQffW1qxOFWh4TFLujAbMAtHwNE/+2MAqwqK/+/UmK8MoLr53Uq42RHl83tz
+psIT9q6tyKmSsj1m8RAaJeoNOqMvqCpt+UGqqpn9q2Mq5HT7VE4D+f4aQk8q8ny6
+x3SD4ZCyqfl5g2pvu9UaGGoWLG3e9TKFTzkuuCjZA/oC9HfoNa97jB1Ubp3kS371
+mCdRTAVvjZed1FaUztii/iOQLiqqUtL//QKEcUjzxb5q/EOozp9S0lXsGqxuoJ5y
+73AH12IdOdRPEab93zGzn9TAku9Sz1sfvtxTpeAwmm+jCujWpc/1e0dgn3gti1rg
+yLYVfgILqnrv5b3qmzfxqD1au1e/V1l/hIEDC+gy4ljdt1Kw7IlnaFEMnVfgQiBV
+QbMszwDf7ocEO345y2IIHdTI0RwjPtxlB30/ynuhsABAPDPb8Dnvv6l4t7mVbpP4
+/mdIlk9Br0xRVOwI9oEUz6XssLEGMev8ZWN4I/Iio30wezAdBgNVHQ4EFgQUa7OS
+X6AqXl9UsmDaE9sXHUplFsQwHwYDVR0jBBgwFoAUbwnMHdmbegyqI1ySJbOkwc57
+2BswGwYDVR0RBBQwEoIQcGVlci5sYWIuaW52YWxpZDAOBgNVHQ8BAf8EBAMCB4Aw
+DAYDVR0TAQH/BAIwADALBglghkgBZQMEAxIDggzuAPd5Lf5HfbpTxIREHmq0xJYL
+XRNy9U4AOSkInuNmgE7Gy+sSZZvGFX2UA5bWuCR4jr3vRrkcGuMK+CHTu3ZD+syE
+dk0Dcw/dleI5kABwsAgQp0bFBd/J5MNEjjaEGJJXc50AgJRKG1kGRmi1OMAHUxeM
+7iTPIqHxdS2QSuXg4hsSoQZHj/rhaikiqGJTbQErFd3eSWoZ7TLYzq2QjEjW3X4G
+BahyQT6JfPKvGvVt+Y7Z5C3UvBO5Ph8tuJfgHVwP/ZJPZ4/iokb8+MuOP3xVJZ43
+WjbvoR9ye7NZ0Uj0gGTD2wC/Bn4EsPmI38nSJEPHvt9Qb11ZU5ExEXzbur4LwCht
+YeE4tUWHBljCCt++PK5iyHi+vhPf9hyPgPEqP2fQJoauUyPxJtEsTYHVliAl/k4m
+lbNK80+mP85NuT9xWXr4cPmDyOePXvCfVwsYvQ4c8SxLf9pKKhrrMPV/sEI2V7wM
+ogHcPc+148tXxK6iY9zMuYUChKZOT9nilFKKq/8SpkYnqWiLQyOBGrw7E5QpJad+
+4Iu7ydoq7UWBdgB0mTMrmOgrqj/YNKJeJRs2eZjDjBZCglPyUMmwYwc/VUbnftr9
+dMixZbnijCVMeSypiDyPTM6RfDCN/ZCIqvML6fUNtX4Hjni/ld12+ROD6b4vzuX/
+FVVaalkPoI6yylzImeo/rS+ElyRyMRVprwqcgssAy8ZVfDBuuq9lUOKEkyu70AQ0
+DS3SjhmoCcLyEk3j4A/24qX4jLvrQloun43hTeYIWj6m/e3+MyXOty209RiE3QK7
+OUS2m5gxAEWqhREQS5AA8DutEKVvcMZvKa8nCeSaoZ+ocsR+YWG80Sp92T1F9aLz
+Mh4WjxPEy1iBmOtDT51meEx7ehDPTbS+xmM+2gpHjk6htP8NKleBUpa3HxRb5uZ/
+7b007kSonYScH0Okp5vg9mn6GVWav9zAYjEGPXuIwZHAkoJlRxa0C/EBFAurvMab
+yHCPH71xPBY9BBl2QfDC5Zm0dW19/h1eFxq1u1nOUjf1A0yLM/24gU+7uGshYLIw
+DPY3pc5eD6HdqQSZLF5rPNssdrEGfjGSvcKW+sm0bz0zTAkScITyIhmRgDitwXME
+cxbiN6aaCo7vee/41YT0tJtup/tr6vXgG0QTxlda1OP8E8+NbbsijroMb+ZJ0NRX
+GYvgk5U/CoYgEBEmk0NQ9SOpj47z2/aGUNW0GTYpilW0UXKbUA7r4UdzDYitYwL5
+/V972dugxnwb46tzw619r0sUWSrElq/N0csn6efNFZOIFI+fd3IFboPDUKy2B0Ga
+7B/pPN0PQZluJdDm31q0knhtjzw6oAEng1MrNcV+GrdSdAbX/OBo1GzyyTg/y2XX
+TR5qrDzxHGM4AJ0vCd52JCcmM0v0/04wj8acu8Wtopemerzj/eT+4bUSTThJmD1O
++VNYtDWDlBGuVqJTdXNEZFMErtstSz+8qjZlslqh+5by9oPKUBd5AT768IA7ZBNr
+xiCRMBoZaQ1fVEJpYsLNwtcL0jeAQPCktaxUEq+3YxkYh4gNgDjWFfuiFt9tVbV9
+FBJgWA3kqXJfwribnZRu75MHA6PcxggRoksRalWyuMQCuSW1+qd3zZVy84iPxvry
+m6JhWjj4gtCxxESDg3rcXzc0iYjeOM2AwUj4uJEkDmtfS9xrmenw+5C0brbJvufO
+OwkfvY2HptI04SP4ZrckfgRaX3Ao4bfIyJ91/6n6lwhEeGfiGsIEUpxklXXfzfUj
+H1K7r1H7p5v64CHgc7iJ4fSm9YJnmcRadgNOUVQ0jlP4F1aIgU5cgTXo1dWrxYbq
+xSqp0NzzOcs04L7DIPQXAxTJqH1MV3MB7Plu66dKvZrciQQi29i3JrNOmDyBM3Mg
+VSvRl5DurOIgURsRFU2pJHCkD9s5uEYxPUXlLJNNtVfovBAqbpxFwkUIWLh6ftCr
+PGwufms1zGx/jLqods+nXttib0kDnhOa8vBKXmr5WZUChirJcPPn3O7zD2bJlxr9
+ecX+Kvkz2OWJWJqDbD1VuWpclmmhG4jMrqGLOgfObG7TTWMwAX/jzZYVWt7NvpOp
+EWqL6iV4iHq66JY4WTlO4xJPuzA43yONhD6/ZBI0XkWs7XbuBevi5lMpMKW6Gbwn
+MUlB7hXISYSraC+a28W8KOr2rIVto8auaUl3uulGLJCmVUwDua2384Pb4zmlCyKF
+Ed5E9AWAOEIDsiRXUKfZmED6DycjrBZNr1Ozp1HiEK4cj7gKjEArSWrxfrO/seMT
+Sv4a7szB0DfkX//CBVkZhcmDwDpYbQcWnCihdLKMyBaK5/ktV7HatJlWTUCxXcqB
+wKaNArhpot7NfzDrozMJYfzTg4vr59nPzHRKr0oT8uOVUC+p2kIsCzaoWTWwyogG
+oPDsc5fxQyVDJZXZ/xDursUGSmrpzHrebQC/TJk2S5eJlw4Wq2ZxHSaZu5QxpqiS
+U+82xE7JTsNqu9m1nlvFBCrn3ijZXWXS4o/kix3uGEz1k9xP+e0JzV1ymzZXrHg6
+uqpOlX7bGLob2m9jPb4gRV7jom4u3zK5yfjAB4pItkVOk16td4G7x5YEwDby8ptJ
+XWgYqNB662l27FMSrmYnQSBFk2sBqoHvkFuU5D4yhNVRLliz6ogKh0YXXEJrXRDS
+9k6trSgLgf2dhtyIbgyKojVP4JO/Oge8jkiNUCYWVaXWfDGMu8O2ucZQ4Zc7u/y/
+MuJUyhpenoQWobaWBI4ugokwBoIXsVpEjkHverpZBohkQogs5ap1/rup1QLxN/kB
+wXjkNPIrsnZ4Ux3nfRjWkg6m+j26calbL0ui8GXwVynnOvBTDmBn5pk63+bwypT1
+1ETKfxQyEMxW6lbhwlzsXfKRK06vbTwIzmLIemD+w6yzrCFYP00U5zQuYjnQf7dh
+yji9ezKLPiol3ZOiq7hvDWLLS11KVpFZBMPdk/+A5MkjgznzIC0sMYA39TtK8i16
+P8lN/qzqgjGKXp8A8C+lprWVNxuXTT8ZEWH36J9/4fXPMcE3njucBD/ZsA6nR8Tg
+udq1AqiErwHYil6iW0Ggus/ijMiUhGb0rFJ87WvC9CklMKARoeyxNAe54sUcQF7U
+tNLQv1u8hU7OhQD0HeyNOuJk8UQpSsWn3e2KeLqfxud+sjzu4Tf0yHo2F4rgPpF7
+FMOmoRb54oNNpyLEdrDrKl8Z81a0WE8AYO1m6pVWy5tTlVmHWEbcNXxPenDX+chg
+UTofozx13UYurbnHdtLoDlEMXCZSetvNZoWIJxLPHWBQPtIfCEsHlFZfDCWQuwZF
+qXcbcmlEBhuzuzGYvlxQ7b5UJ6DnMemJWk6ovqp9TlSBDEyOYjp9yN1oaywK+1re
+wwO9i9eS9ZlxfPFlV5WMkE1O5m5+ZZtx7pAaeeZu/qsMLjCZfDHRYe1ptkKLXaJG
+vDGNHBU5q2BAT9zlarraVynOtm+CUmi/TS9RSTLJOxFE9eLsH8xTq3Q+UHVQo55+
+4Z2LIpbSe08mb13H6rO6s1qAQWhdiTtBvJCiP1Og8gdUKmISEGbMGp/KowYvBZFC
+D+pqvMuY9GwqfxIJqU5KvDjW0GVsbTfZ2EkEU9o7ZHvjSFZ7kg2n2NBMCEeAeEcY
+NE1MyZ6YHm3HaL2zBA2JrKPxkUZjWZ7EUoZ3bdfO9Uu0jPiVLQyq9PkHNd8LGWsK
+SIQoVltshaA2+Ot1zXiO2lpATH0nn8rViO8nw5Uc9gvyGB4oa6a42ieiFP3OzkRo
+9xELFi9mGC9oyYjVw8WNi39FWnop4AbuUoNEMgeuKWxR8KfVes9TGMP61Zfq03fQ
+zkiV/d/wqWOxo2bX2p/WlSMrz1W9zmRwDcwLWKit0o8JIZoo/txbZmdHjEUEEQ2k
+Cr8gbMT8MwCicFbRAKU6tnxTzkS3nZHOsKPZyEp9HoGqMkbS9ZW1jL5x02DTidJ3
+dYQjlI2/zd6M961M6TzTOgpeKEtz4QZfoK8nj0Ysrg0GFb7ttYOpJptyB+PpMM1i
+3/7WReaYnr5bSfe1yGZDa15dVgc4BDDntsVc1lE1nfWgGyEuNntVaL+K4Zxr2M8A
+1YAN0h7VM2nLWvknBoHXkmE6hrKpMakKyW67IT+EHTW87t1NfloVaabRi8ClbV6C
+JomPZz7UhIIR03CymSRtUf6WvzX1i0q2++jVxKSB30roGXlR5cvaia0E3JwVF8Dp
+qsLkBc8hD55PtoWG0PwEH75fdR4cQiDgWelBivIgi2ue4OqR8HR6XVPhalwDm96P
+wBieC6tZ4LD5HdMKTzaPyj29K7ecnwbrrOw7Gcx8yqbPZYD1eEVOgu3CinIuUa5B
+wZBjfrYDLKDhoqqhYGRIVJKrtM3Y/QUT7g5DZ87p8fUhTWZxejA7RHW6CrPBAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcKERYbHg==
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIBkzCCATqgAwIBAgIUSikgCp5HgwrdgoRkUZ81puE8WMYwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjMxMDEwMTAxWhcNMjcwMTA3MDEwMTAxWjAoMREwDwYDVQQKDAhvcGVuLWxhYjET
+MBEGA1UEAwwKZ2F0ZXdheS1jYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABIIK
+gipdOUqYCDpr23g44ifHbZ+P7cs9juT9mgrVlSpBjxZGONziJwfV3//MgQMGI/Qf
+UDfyw4YB64s1QELCHo6jQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBQJk1bPW7G/fBb34Ta1Vc91snqcZDAKBggqhkjOPQQDAgNH
+ADBEAiBkI7bTrBAQU1vIASMHyLEk2joxKVHbpUQEn4y0O/1LIwIgJY8yorTUcNLe
+EtuULnJ8sFxmKIruny4ofH9UNiUWgjU=
+-----END CERTIFICATE-----
+=== certlist
+
+List of X.509 End Entity Certificates
+
+  subject:  "O=open-lab, CN=gateway.lab.invalid"
+  issuer:   "O=open-lab, CN=gateway-ca"
+  validity:  not before Dec 31 00:01:05 2026, ok
+             not after  Jan 02 01:01:05 2027, ok (expires in 47 hours)
+  serial:    40:1b:58:5b:df:5c:e2:c7:a4:88:5c:68:56:68:19:a6:6a:b4:13:77
+  altNames:  gateway.lab.invalid
+  flags:     
+  authkeyId: 09:93:56:cf:5b:b1:bf:7c:16:f7:e1:36:b5:55:cf:75:b2:7a:9c:64
+  subjkeyId: 4e:99:36:38:88:2f:59:55:13:cc:eb:92:7d:ea:b3:ae:16:38:57:d1
+  pubkey:    ECDSA 256 bits
+  curve:     prime256v1
+  keyid:     04:c4:8e:54:08:2c:c8:2c:3a:e1:ea:ed:9b:28:9a:0f:79:c1:37:ef
+  subjkey:   4e:99:36:38:88:2f:59:55:13:cc:eb:92:7d:ea:b3:ae:16:38:57:d1
+
+  subject:  "O=open-lab, CN=peer.lab.invalid"
+  issuer:   "O=open-lab, CN=new-root"
+  validity:  not before Dec 31 00:01:05 2026, ok
+             not after  Jan 02 01:01:05 2027, ok (expires in 47 hours)
+  serial:    06:c3:af:35:d4:93:87:5e:8b:28:23:66:b1:94:55:c7:68:2b:1c:dd
+  altNames:  peer.lab.invalid
+  flags:     
+  authkeyId: 6f:09:cc:1d:d9:9b:7a:0c:aa:23:5c:92:25:b3:a4:c1:ce:7b:d8:1b
+  subjkeyId: 6b:b3:92:5f:a0:2a:5e:5f:54:b2:60:da:13:db:17:1d:4a:65:16:c4
+  pubkey:    ML_DSA_65 15616 bits, has private key
+  keyid:     38:3a:12:91:ce:d5:49:00:eb:f2:b0:05:f2:9e:ed:6b:d9:7e:ed:87
+  subjkey:   6b:b3:92:5f:a0:2a:5e:5f:54:b2:60:da:13:db:17:1d:4a:65:16:c4
+
+List of X.509 CA Certificates
+
+  subject:  "O=open-lab, CN=gateway-ca"
+  issuer:   "O=open-lab, CN=gateway-ca"
+  validity:  not before Dec 31 01:01:01 2026, ok
+             not after  Jan 07 01:01:01 2027, ok (expires in 6 days)
+  serial:    4a:29:20:0a:9e:47:83:0a:dd:82:84:64:51:9f:35:a6:e1:3c:58:c6
+  flags:     CA CRLSign self-signed 
+  subjkeyId: 09:93:56:cf:5b:b1:bf:7c:16:f7:e1:36:b5:55:cf:75:b2:7a:9c:64
+  pubkey:    ECDSA 256 bits
+  curve:     prime256v1
+  keyid:     58:42:03:29:fa:f8:d2:99:84:49:6a:67:8c:a3:6f:22:e7:9c:17:f4
+  subjkey:   09:93:56:cf:5b:b1:bf:7c:16:f7:e1:36:b5:55:cf:75:b2:7a:9c:64
+=== cas
+-----BEGIN CERTIFICATE-----
+MIIBkzCCATqgAwIBAgIUSikgCp5HgwrdgoRkUZ81puE8WMYwCgYIKoZIzj0EAwIw
+KDERMA8GA1UECgwIb3Blbi1sYWIxEzARBgNVBAMMCmdhdGV3YXktY2EwHhcNMjYx
+MjMxMDEwMTAxWhcNMjcwMTA3MDEwMTAxWjAoMREwDwYDVQQKDAhvcGVuLWxhYjET
+MBEGA1UEAwwKZ2F0ZXdheS1jYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABIIK
+gipdOUqYCDpr23g44ifHbZ+P7cs9juT9mgrVlSpBjxZGONziJwfV3//MgQMGI/Qf
+UDfyw4YB64s1QELCHo6jQjBAMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBQJk1bPW7G/fBb34Ta1Vc91snqcZDAKBggqhkjOPQQDAgNH
+ADBEAiBkI7bTrBAQU1vIASMHyLEk2joxKVHbpUQEn4y0O/1LIwIgJY8yorTUcNLe
+EtuULnJ8sFxmKIruny4ofH9UNiUWgjU=
+-----END CERTIFICATE-----
+=== cafiles
+1ba77c430d27df012577f6596c3c67e4f4a6139220a2da904133206190fae34f gateway-ca.crt
+=== end
